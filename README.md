@@ -12,16 +12,17 @@
 **Groupe :** … (5 étudiants au plus) · **Mention et niveau :** …
 
 | Membre (NOM, prénom)                | Compte GitHub |
+|---|---|
 | ANDRIANANTENAINA Havotra Herilanto  | https://github.com/havotraherilantoandrianantenai-source|
 | BELAHY China Jeudidiah              | https://github.com/ChiJeudidiah/algoM1.git |
-| RANDRIANIAINA Falimanana Lucien | https://github.com/Lucien-RANDRIANIAINA |
+| RANDRIANIAINA Falimanana Lucien     | https://github.com/Lucien-RANDRIANIAINA |
 | RAVELONARIVO Toky Irina             | https://github.com/Toky-code123|
-| RAZAFINDRAKOTO Alexandre Donald | https://github.com/DONALD0018 |
+| RAZAFINDRAKOTO Alexandre Donald     | https://github.com/DONALD0018 |
 
 | | |
 |---|---|
 | **Dépôt** | https://github.com/ChiJeudidiah/algoM1.git |
-| **Adresse renseignée dans le [formulaire de rendu](https://docs.google.com/forms/d/e/1FAIpQLSfdw0EA7a1sWar1eDTjVG7BGPA1To9a1hycb2p0MtQXJVK3vQ/viewform)** | Oui / Non |
+| **Adresse renseignée dans le [formulaire de rendu](https://docs.google.com/forms/d/e/1FAIpQLSfdw0EA7a1sWar1eDTjVG7BGPA1To9a1hycb2p0MtQXJVK3vQ/viewform)** | Oui |
 | **Date du dernier commit** | 02/12/26 |
 
 Sujet : [github.com/AndryRAB/hackathon-sac-a-dos](https://github.com/AndryRAB/hackathon-sac-a-dos) · ISPM — [www.ispm-edu.com](https://www.ispm-edu.com)
@@ -33,12 +34,8 @@ Sujet : [github.com/AndryRAB/hackathon-sac-a-dos](https://github.com/AndryRAB/ha
 | | |
 |---|---|
 | **Langage et version** | Python 3.12.3 |
-| **Bibliothèques utilisées** |
-      -json : pour lire le fichier d'instance. json.load(f) transforme le contenu du fichier en dictionnaire Python (d["objets"], d["capacite"], d["cible"]). C'est le format d'échange le plus simple pour stocker une instance du problème du sac à dos : liste d'objets (poids, valeur), capacité K et valeur cible V
-      -math : pour calculer la distribution softmax : chaque candidat reçoit un poids exp((score - m) / T)
-      -random : pour le tirage uniforme (rng.choice) et pour le tirage pondéré softmax (rng.random() comparé aux probabilités cumulées, c'est un tirage par « roulette »).|
-| **Générateur pseudo-aléatoire** | 
-      random.Random(graine) (Mersenne Twister), un générateur dédié créé une seule fois   par série de 300 tentatives, donc indépendant du générateur global et reproductible. |
+| **Bibliothèques utilisées** | -json : pour lire le fichier d'instance. json.load(f) transforme le contenu du fichier en dictionnaire Python (d["objets"], d["capacite"], d["cible"]). C'est le format d'échange le plus simple pour stocker une instance du problème du sac à dos : liste d'objets (poids, valeur), capacité K et valeur cible V . -math : pour calculer la distribution softmax : chaque candidat reçoit un poids exp((score - m) / T) -random : pour le tirage uniforme (rng.choice) et pour le tirage pondéré softmax (rng.random() comparé aux probabilités cumulées, c'est un tirage par « roulette »).|
+| **Générateur pseudo-aléatoire** | random.Random(graine) (Mersenne Twister), un générateur dédié créé une seule fois par série de 300 tentatives, donc indépendant du générateur global et reproductible. |
 | **Graines** | 101, 202, 303 |
 | **Tentatives par graine et par réglage** | 300 |
 
@@ -49,6 +46,7 @@ python main.py partie1  # cours_3 + solveur à budget
 python main.py q5   # probabilités softmax
 python main.py q6   # tirage pondéré + qualite_6
 python main.py partie3  # compromis_10 → CSV + courbe
+
 ```
 
 Organisation du dépôt (un mot par fichier ou dossier) :
