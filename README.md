@@ -14,8 +14,8 @@
 | Membre (NOM, prénom)                | Compte GitHub |
 | ANDRIANANTENAINA Havotra Herilanto  |---|
 | BELAHY China Jeudidiah              | @… |
-| RAVELONARIVO Toky Irina             | @… |
 | RANDRIANIAINA Lucien | @… |
+| RAVELONARIVO Toky Irina             | @… |
 | Alexandre | @… |
 
 | | |
