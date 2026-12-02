@@ -90,11 +90,11 @@ Le seul ensemble valide est {B, C}. Si le premier objet tiré est A (probabilit�
 ### Premier contrôle
 
 | Instance  | Graine | Tentatives | Succès | Taux   |
-|-------|---|--------|------------|--------|---------
+|-----------|--------|------------|--------|---------
 | `cours_3` | 101    |   300      | 196    | 65,33% |
 | `cours_3` | 202    |   300      | 198    | 66%    |
 | `cours_3` | 303    |   300      | 201    | 67%    |
-| **Total** |  …     |   900      | 595    |
+| **Total** |  …     |   900      | 595    |        |
 
 Écart entre notre prédiction et notre mesure, et explication :
 
@@ -221,7 +221,7 @@ Cochez une case :
 
 | Membre | Outil (nom, version ou modèle) | Usage (comprendre, concevoir, coder, déboguer, rédiger, traduire…) | Parties concernées (fichiers, fonctions, questions) |
 |---|---|---|---|
-| Nous 5  | Claude | Comprendre : explication des bibliothèques utilisées et de leur rôle.. Vérifier les calcul fait à la main |
+| Nous 5  | Claude | Comprendre : explication des bibliothèques utilisées et de leur rôle.. Vérifier les calcul fait à la main | algo.py
 
 ### Principales invites (prompts)
 
@@ -247,21 +247,11 @@ Nous avons comparé chaque mesure à une prédiction faite à la main : 2/3 pour
 
 | Membre | Contributions principales (parties, fichiers, fonctions) |
 |---|---|
-|ANDRIANANTENAINA Havotra Herilanto	
-  algo.py : charger_instance, valider, tentative. 
-  Partie 1 : questions 1 à 3 (calculs à la main sur cours_3, prédiction 2/3).
-|BELAHY China Jeudidiah	
-  Gestion du dépôt GitHub (structure, commits, rendu du lien dans le formulaire). 
-  main.py : partie1, solveur_budget et réponse sur le INCONNU. Section 0 (reproduction des résultats).
-|RANDRIANIAINA Falimanana Lucien	
-  algo.py : qualites, normaliser, proba, choisir (softmax et tirage par cumul). 
-  Partie 2 : questions 4 et 5 (calcul à la main à T = 0,10).
-|RAVELONARIVO Toky Irina	
-  main.py : question5, question6. 
-  Partie 2 : vérification du tirage pondéré (100 000 tirages) et comparaison des gloutons sur qualite_6.
-|RAZAFINDRAKOTO Alexandre Donald	
-  main.py : partie3 (CSV resultats_compromis10.csv, courbe courbe_temperature.png). 
-  Partie 3 : questions 7 et 8, analyse du meilleur réglage T = 0,15. Sections 5 et 6 (lien avec l'IA, conclusion).
+|ANDRIANANTENAINA Havotra Herilanto	| algo.py : charger_instance, valider, tentative. Partie 1 : questions 1 à 3 (calculs à la main sur cours_3, prédiction 2/3).|
+|BELAHY China Jeudidiah	|Gestion du dépôt GitHub (structure, commits, rendu du lien dans le formulaire). main.py : partie1, solveur_budget et réponse sur le INCONNU. Section 0 (reproduction des résultats).|
+|RANDRIANIAINA Falimanana Lucien | algo.py : qualites, normaliser, proba, choisir (softmax et tirage par cumul). Partie 2 : questions 4 et 5 (calcul à la main à T = 0,10). |
+|RAVELONARIVO Toky Irina	| main.py : question5, question6. Partie 2 : vérification du tirage pondéré (100 000 tirages) et comparaison des gloutons sur qualite_6.|
+|RAZAFINDRAKOTO Alexandre Donald	| main.py : partie3 (CSV resultats_compromis10.csv, courbe courbe_temperature.png).  Partie 3 : questions 7 et 8, analyse du meilleur réglage T = 0,15. Sections 5 et 6 (lien avec l'IA, conclusion).|
 
 ## 9. Autres aides
 
