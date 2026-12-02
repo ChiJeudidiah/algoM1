@@ -17,8 +17,7 @@ def choisir(candidats, rng):
     return rng.choice(candidats)
 
 
-def tentative(objects, K, V, graine):
-    rng = random.Random(graine)
+def tentative(objects, K, V, rng):
     indices = []
     while True:
         valeur_totale = sum(objects[i][1] for i in indices)
@@ -37,18 +36,17 @@ def tentative(objects, K, V, graine):
         if not candidats:
             return None
 
-        indice = choisir(candidats, rng)
-        indices.append(indice)
+        indices.append(choisir(candidats, rng))
 
 
-def taux_success(objects, K, V, totalTentatives, graine):
+def taux_succes(objects, K, V, totalTentatives, graine):
     succes = 0
     rng = random.Random(graine)
     for _ in range(totalTentatives):
         resultat = tentative(objects, K, V, rng)
         if resultat is not None:
             succes += 1
-    return succes / totalTentatives
+    return round(succes / totalTentatives, 4)
 
 
 def solveur_budget(objects, K, V, budget, graine):

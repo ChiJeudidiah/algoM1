@@ -4,18 +4,6 @@ import csv
 import matplotlib.pyplot as plt
 
 
-objets = [
-    (9, 19),
-    (2, 5),
-    (2, 5),
-    (2, 5),
-    (2, 5),
-    (2, 5)
-]
-
-rng = random.Random(303)
-
-
 def qualites(mode, objects):
     if mode == "densite":
         return [obj[1] / obj[0] for obj in objects]
@@ -59,19 +47,12 @@ def choisir(candidats, scores, T, rng):
 
 def proba(T, scores, candidats):
     maximum = max(scores[i] for i in candidats)
-
-    poids = [
-        math.exp((scores[i] - maximum) / T)
-        for i in candidats
-    ]
-
+    poids = [math.exp((scores[i] - maximum) / T) for i in candidats]
     total = sum(poids)
-
     return [p / total for p in poids]
 
 
 # QUESTION 6
-
 print("Qualités par densité :", qualites("densite", objets))
 print("Choix :", choix_glouton(qualites("valeur", objets)))
 
